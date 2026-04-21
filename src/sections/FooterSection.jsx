@@ -6,7 +6,7 @@ const FooterSection = () => {
   });
 
   return (
-    <section className="footer-section">
+    <section id="contacto" className="footer-section">
       <img
         src="/images/footer-dip.png"
         alt=""
@@ -16,14 +16,14 @@ const FooterSection = () => {
       <div className="2xl:h-[110dvh] relative md:pt-[20vh] pt-[10vh]">
         <div className="overflow-hidden z-10">
           <h1 className="general-title text-center text-milk py-5">
-            #CHUGRESPONSIBLY
+            Hablemos de abastecimiento
           </h1>
         </div>
 
         {isMobile ? (
           <img
             src="/images/footer-drink.png"
-            className="absolute top-0 object-contain"
+            className="footer-media absolute top-0 object-contain"
           />
         ) : (
           <video
@@ -31,64 +31,76 @@ const FooterSection = () => {
             autoPlay
             playsInline
             muted
-            className="absolute top-0 object-contain mix-blend-lighten"
+            className="footer-media absolute top-0 object-contain mix-blend-lighten"
           />
         )}
 
-        <div className="flex-center gap-5 relative z-10 md:mt-20 mt-5">
-          <div className="social-btn">
-            <img src="./images/yt.svg" alt="" />
-          </div>
-          <div className="social-btn">
-            <img src="./images/insta.svg" alt="" />
-          </div>
-          <div className="social-btn">
-            <img src="./images/tiktok.svg" alt="" />
-          </div>
+        <div className="flex-center gap-5 relative z-10 md:mt-20 mt-5 flex-wrap">
+          <a
+            href="mailto:kdarlach58@gmail.com"
+            className="social-btn md:w-auto md:px-8 text-milk font-paragraph uppercase tracking-[0.2em]"
+          >
+            Correo comercial
+          </a>
+          <a
+            href="https://wa.me/59172980655?text=Hola%20SO%27C%2C%20quisiera%20informacion%20sobre%20sal%20rosada%20industrial."
+            target="_blank"
+            rel="noreferrer"
+            className="social-btn md:w-auto md:px-8 text-milk font-paragraph uppercase tracking-[0.2em]"
+          >
+            WhatsApp directo
+          </a>
         </div>
 
         <div className="mt-40 md:px-10 px-5 flex gap-10 md:flex-row flex-col justify-between text-milk font-paragraph md:text-lg font-medium">
-          <div className="flex items-center md:gap-16 gap-5">
+          <div className="flex items-start md:gap-16 gap-5 md:flex-row flex-col">
             <div>
-              <p>SPYLT Flavors</p>
+              <p>Productos</p>
             </div>
             <div>
-              <p>Chug Club</p>
-              <p>Student Marketing</p>
-              <p>Dairy Dealers</p>
+              <p>Sal fina alimentaria</p>
+              <p>Sal gruesa premium</p>
+              <p>Sal industrial a pedido</p>
             </div>
             <div>
-              <p>Company</p>
-              <p>Contacts</p>
-              <p>Tasty Talk</p>
+              <p>Operacion</p>
+              <p>500+ t/mes</p>
+              <p>Sacos 25 / 50 kg</p>
+              <p>Big Bags 1000 kg</p>
+              <p>Granel por camion</p>
             </div>
           </div>
 
           <div className="md:max-w-lg">
             <p>
-              Get Exclusive Early Access and Stay Informed About Product
-              Updates, Events, and More!
+              Enviamos muestras sin costo, coordinamos visitas tecnicas y
+              respondemos en menos de 24 horas habiles.
             </p>
-            <div className="flex justify-between items-center border-b border-[#D9D9D9] py-5 md:mt-10">
-              {/* The input field and arrow icon for newsletter signup. */}{" "}
-              {/* A
-          border at the bottom for a clean, modern look. */}
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="w-full placeholder:font-sans placeholder:text-[#999999]"
-              />
-              <img src="/images/arrow.svg" alt="arrow" />
+            <div className="border-b border-[#D9D9D9] py-5 md:mt-10 space-y-3">
+              <p>Tarija, Bolivia / Domingo Paz Esq. 286</p>
+              <p>kdarlach58@gmail.com</p>
+              <p>WhatsApp: +591 72980655</p>
+              <p>Registro SENASAG Bolivia / ISO en proceso</p>
             </div>
           </div>
         </div>
 
+        <div className="flex justify-center relative z-10 md:mt-16 mt-10 px-5">
+          <a
+            href="https://wa.me/59172980655?text=Hola%20SO%27C%2C%20quiero%20cotizar%20sal%20rosada%20para%20mi%20empresa."
+            target="_blank"
+            rel="noreferrer"
+            className="footer-whatsapp-btn"
+          >
+            Cotizar por WhatsApp
+          </a>
+        </div>
+
         <div className="copyright-box">
-          {/* The final row with copyright and legal links. */}
-          <p>Copyright © 2025 Spylt - All Rights Reserved</p>
+          <p>Salinas O&apos;Connor SRL (SO&apos;C) / Tarija, Bolivia</p>
           <div className="flex items-center gap-7">
-            <p>Privacy Policy</p>
-            <p>Terms of Sеrvice</p>
+            <p>Sal rosada natural de origen andino</p>
+            <p>Trazabilidad por lote</p>
           </div>
         </div>
       </div>

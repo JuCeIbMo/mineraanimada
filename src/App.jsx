@@ -9,19 +9,33 @@ import NutritionSection from "./sections/NutritionSection";
 import BenefitSection from "./sections/BenefitSection";
 import TestimonialSection from "./sections/TestimonialSection";
 import FooterSection from "./sections/FooterSection";
+import { useMediaQuery } from "react-responsive";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
 const App = () => {
-  useGSAP(() => {
-    ScrollSmoother.create({
-      smooth: 3,
-      effects: true,
-    });
+  const isDesktop = useMediaQuery({
+    query: "(min-width: 1025px)",
   });
 
+  useGSAP(() => {
+    if (!isDesktop) {
+      ScrollSmoother.get()?.kill();
+      return;
+    }
+
+    const smoother = ScrollSmoother.create({
+      smooth: 1.4,
+      effects: true,
+    });
+
+    return () => {
+      smoother.kill();
+    };
+  }, [isDesktop]);
+
   return (
-    <main>
+    <main className="app-shell">
       <NavBar />
       <div id="smooth-wrapper">
         <div id="smooth-content">

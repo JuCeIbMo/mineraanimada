@@ -74,11 +74,11 @@ const NutritionSection = () => {
 
       <img src="/images/big-img.png" alt="" className="big-img" />
 
-      <div className="flex md:flex-row flex-col justify-between md:px-10 px-5 mt-14 md:mt-0">
+      <div className="nutrition-content flex md:flex-row flex-col justify-between md:px-10 px-5 mt-14 md:mt-0">
         <div className="relative inline-block md:translate-y-20">
-          <div className="general-title relative flex flex-col justify-center items-center gap-24">
+          <div className="general-title relative flex flex-col justify-center items-center md:gap-24 gap-10">
             <div className="overflow-hidden place-self-start">
-              <h1 className="nutrition-title">It still does</h1>
+              <h1 className="nutrition-title">Capacidad que responde</h1>
             </div>
             <div
               style={{
@@ -87,17 +87,17 @@ const NutritionSection = () => {
               className="nutrition-text-scroll place-self-start"
             >
               <div className="bg-yellow-brown pb-5 md:pt-0 pt-3 md:px-5 px-3">
-                <h2 className="text-milk-yellow">Body Good</h2>
+                <h2 className="text-milk-yellow">a escala</h2>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="flex md:justify-center items-center translate-y-5">
+        <div className="flex md:justify-center items-center md:translate-y-5">
           <div className="md:max-w-xs max-w-md">
-            <p className="text-lg md:text-right text-balance font-paragraph">
-              Milk contains a wide array of nutrients, including vitamins,
-              minerals, and protein, and this is lactose free
+            <p className="text-lg md:text-right text-center text-balance font-paragraph">
+              Produccion de 500+ toneladas por mes, analisis fisico-quimico por
+              lote y capacidad de escalar segun la demanda de cada cliente.
             </p>
           </div>
         </div>
@@ -108,7 +108,7 @@ const NutritionSection = () => {
               <div key={index} className="relative flex-1 col-center">
                 <div>
                   <p className="md:text-lg font-paragraph">{nutrient.label}</p>
-                  <p className="font-paragraph text-sm mt-2">up to</p>
+                  <p className="font-paragraph text-sm mt-2">dato clave</p>
                   <p className="text-2xl md:text-4xl tracking-tighter font-bold">
                     {nutrient.amount}
                   </p>

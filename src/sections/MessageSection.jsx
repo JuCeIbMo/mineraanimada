@@ -68,10 +68,10 @@ const MessageSection = () => {
 
   return (
     <section className="message-content">
-      <div className="container mx-auto flex-center py-28 relative">
+      <div className="container mx-auto flex-center md:py-28 py-20 relative px-5">
         <div className="w-full h-full">
           <div className="msg-wrapper">
-            <h1 className="first-message">Stir up your fearless past and</h1>
+            <h1 className="first-message">Origen andino, extraccion natural</h1>
 
             <div
               style={{
@@ -80,21 +80,21 @@ const MessageSection = () => {
               className="msg-text-scroll"
             >
               <div className="bg-light-brown md:pb-5 pb-3 px-5">
-                <h2 className="text-red-brown">Fuel Up</h2>
+                <h2 className="text-red-brown">Control</h2>
               </div>
             </div>
 
             <h1 className="second-message">
-              your future with every gulp of Perfect Protein
+              y suministro a gran escala para la industria
             </h1>
           </div>
 
           <div className="flex-center md:mt-20 mt-10">
-            <div className="max-w-md px-10 flex-center overflow-hidden">
+            <div className="max-w-xl md:px-10 px-2 flex-center overflow-hidden">
               <p>
-                Rev up your rebel spirit and feed the adventure of life with
-                SPYLT, where you’re one chug away from epic nostalgia and
-                fearless fun.
+                Mas de 15 anos respaldando operaciones B2B con procesos sin
+                aditivos, trazabilidad por lote y despacho flexible en sacos,
+                big bags o granel.
               </p>
             </div>
           </div>

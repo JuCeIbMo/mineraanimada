@@ -24,7 +24,7 @@ const VideoPinSection = () => {
         ease: "power1.inOut",
       });
     }
-  });
+  }, [isMobile]);
 
   return (
     <section className="vd-pin-section">
@@ -38,14 +38,14 @@ const VideoPinSection = () => {
       >
         <video src="/videos/pin-video.mp4" playsInline muted loop autoPlay />
 
-        <div className="abs-center md:scale-100 scale-200">
-          <img src="/images/circle-text.svg" alt="" className="spin-circle" />
-          <div className="play-btn">
-            <img
-              src="/images/play.svg"
-              alt=""
-              className="size-[3vw] ml-[.5vw]"
-            />
+        <div className="abs-center md:scale-100 scale-100">
+          <div className="play-btn flex-col gap-2 text-center text-milk px-4">
+            <p className="font-bold uppercase md:text-2xl text-base leading-none">
+              Proceso SO&apos;C
+            </p>
+            <p className="font-paragraph md:text-sm text-[10px] uppercase tracking-[0.2em]">
+              Extraccion / Triturado / QC / Despacho
+            </p>
           </div>
         </div>
       </div>

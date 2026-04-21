@@ -89,7 +89,10 @@ const FlavorSlider = () => {
               className="elements"
             />
 
-            <h1>{flavor.name}</h1>
+            <div className="product-copy absolute md:bottom-10 md:left-10 bottom-5 left-5 right-5">
+              <h1>{flavor.name}</h1>
+              <p className="mt-2">{flavor.detail}</p>
+            </div>
           </div>
         ))}
       </div>
